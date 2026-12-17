@@ -21,6 +21,11 @@
       "allowedVersions": "<11"
     },
     {
+      "description": "Keep the analyzer on Roslyn 5.12 until the CI SDK compiler ships the matching version; 5.13 analyzers fail with CS9057.",
+      "matchPackageNames": ["Microsoft.CodeAnalysis.CSharp"],
+      "allowedVersions": "<5.13"
+    },
+    {
       "description": "Keep first-party Aspire upgrades coordinated with the tested baseline.",
       "matchPackageNames": ["/^Aspire(?:\\.|$)/i"],
       "enabled": false
